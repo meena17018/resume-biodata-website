@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <a class="logo" href="index.html">MyPortfolio</a>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <ul id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="biodata.html">Biodata</a></li>
+      <li><a class="active" href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="page-wrap">
+
+  <div class="page-heading">
+    <p class="eyebrow">GET IN TOUCH</p>
+    <h1>Contact Me</h1>
+    <p>Use the form below to send a message.</p>
+  </div>
+
+  <section class="content-card contact-card">
+
+    <form id="contactForm"
+          action="https://formsubmit.co/ajax/meena17018@gmail.com"
+          method="POST">
+
+      <label for="name">Your Name</label>
+
+      <input
+        id="name"
+        name="name"
+        type="text"
+        placeholder="Enter your name"
+        required>
+
+      <label for="email">Email Address</label>
+
+      <input
+        id="email"
+        name="email"
+        type="email"
+        placeholder="Enter your email"
+        required>
+
+      <label for="message">Message</label>
+
+      <textarea
+        id="message"
+        name="message"
+        rows="5"
+        placeholder="Write your message"
+        required></textarea>
+
+      <input type="hidden"
+             name="_subject"
+             value="New Portfolio Contact Message">
+
+      <button class="btn" type="submit" id="sendBtn">
+        Send Message
+      </button>
+
+      <p id="formMessage" role="status"></p>
+
+    </form>
+
+    <p class="contact-note">
+      Email: meena17018@gmail.com |
+      Phone: +91 9611585279
+    </p>
+
+  </section>
+
+</main>
+
+<footer>
+  © <span id="year"></span> Meena S | Personal Portfolio
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
